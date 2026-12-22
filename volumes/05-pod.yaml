@@ -6,7 +6,7 @@ metadata:
 spec:
   containers:
   - name: mongodb
-    image: yusufkatike.0.0
+    image: yusufkatike/mongodb:1.0.0
     volumeMounts:
     - name: mongodb-data
       mountPath: /data
